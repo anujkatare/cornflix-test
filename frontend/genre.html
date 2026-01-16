@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Genres</title>
+  <link rel="stylesheet" href="genre.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <section class="genre-page">
+    <h1>Browse by Genre</h1>
+
+    <div class="genre-grid">
+      <a href="#" class="genre-card">Action</a>
+      <div class="genre-card">Comedy</div>
+      <div class="genre-card">Drama</div>
+      <div class="genre-card">Horror</div>
+      <div class="genre-card">Romance</div>
+      <div class="genre-card">Sci-Fi</div>
+    </div>
+  </section>
+
+</body>
+
+<script>
+  document.querySelectorAll(".genre-card").forEach(card => {
+    card.addEventListener("click", (e) => {
+      e.preventDefault();
+      alert("Movies for this genre will be available soon!");
+    });
+  });
+</script>
+
+</html>
